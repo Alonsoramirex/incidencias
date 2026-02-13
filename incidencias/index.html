@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Incidencias</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-content">
+      <h1>Panel de Incidencias</h1>
+      <div class="contador">
+        Total: <span id="total">0</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+
+
+    <div class="card">
+      <h2>Nueva incidencia</h2>
+      <form id="form">
+        <input type="hidden" id="id">
+
+        <input type="text" id="titulo" placeholder="Título" required>
+        <textarea id="descripcion" placeholder="Descripción" required></textarea>
+
+        <select id="estado">
+          <option value="Abierta">Abierta</option>
+          <option value="En proceso">En proceso</option>
+          <option value="Cerrada">Cerrada</option>
+        </select>
+
+        <div class="botones">
+          <button type="submit" class="btn-primary">Guardar</button>
+          <button type="button" id="cancelar" class="btn-secondary">Cancelar</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- LISTA -->
+    <div class="card">
+      <h2>Listado</h2>
+      <ul id="lista"></ul>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
